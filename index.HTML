@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Teguh Pramono</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family: 'Roboto', sans-serif; background-color:#eaf2f8; color:#333;}
+    .container {max-width: 900px; margin:30px auto; background:#fff; border-radius:15px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,0.1);}
+    
+    /* Layout dua kolom */
+    .top-section {display:flex; flex-wrap:wrap; background:#1f618d; color:#fff; padding:30px;}
+    .photo {flex:1; min-width:250px; display:flex; justify-content:center; align-items:center;}
+    .photo img {width:150px; height:150px; object-fit:cover; border-radius:70%; border:4px solid #fff;}
+    .info {flex:2; min-width:250px; padding-left:20px; display:flex; flex-direction:column; justify-content:center;}
+    .info h1 {font-size:28px; margin-bottom:5px;}
+    .info p {font-size:16px; color:#d4e6f1;}
+
+    /* Section */
+    section {padding:25px 30px; border-bottom:1px solid #d4e6f1; transition:all 0.3s ease;}
+    section:last-child {border-bottom:none;}
+    section:hover {background:#f0f8ff;}
+    section h2 {font-size:22px; margin-bottom:15px; color:#1f618d; border-left:5px solid #1f618d; padding-left:10px; display:flex; align-items:center;}
+    section h2 i {margin-right:8px;}
+
+    /* Item */
+    .item {display:flex; flex-direction:column; margin-bottom:15px;}
+    .item .title {font-weight:700; color:#1f618d; margin-bottom:5px;}
+    .item .subtitle {font-size:14px; color:#555; margin-bottom:3px;}
+    .item .date {font-size:13px; color:#999;}
+
+    /* Skills */
+    .skills {display:flex; flex-wrap:wrap; gap:10px;}
+    .skills span {background:#1f618d; color:#fff; padding:7px 15px; border-radius:20px; font-size:14px; transition:all 0.3s ease;}
+    .skills span:hover {background:#2874a6; transform:scale(1.05); cursor:pointer;}
+
+    /* Contact */
+    .contact p {margin-bottom:8px; display:flex; align-items:center; font-size:14px; color:#555; transition:all 0.3s ease;}
+    .contact i {color:#1f618d; margin-right:10px; width:20px; text-align:center;}
+    .contact p:hover {color:#1f618d;}
+
+    @media(max-width:768px){
+      .top-section {flex-direction:column; align-items:center; text-align:center;}
+      .info {padding-left:0; margin-top:15px;}
+      section h2 {justify-content:center;}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Top section dengan foto -->
+    <div class="top-section">
+      <div class="photo">
+        <!-- Ganti src="foto.jpg" dengan foto Anda -->
+        <img src="teguh.jpg" alt="Foto Teguh Pramono">
+        <br>
+      </div>
+      <div class="info">
+        <h1>Teguh Pramono</h1>
+        <h1>-------------------</h1>
+        <p>Jakarta, 29 Juli 1981</p>
+           <p><i class="fas fa-address-card"></i> Kontak</p>
+          <p><i class="fas fa-map-marker-alt"></i> Perumahan The Palm Green Residence, Blok C.24 No.7 RT.02/RW.12, Tambun Utara – Kabupaten Bekasi 17650</p>
+        <p><i class="fas fa-phone"></i> 0813 111 72247</p>
+        <p><i class="fas fa-envelope"></i> Teguh_pm290781@yahoo.co.id</p>
+      </div>
+      
+    </div>
+
+    <!-- Pendidikan -->
+    <section>
+      <h2><i class="fas fa-graduation-cap"></i> Pendidikan</h2>
+      <div class="item">
+        <div class="title">Universitas Gunadarma • S1 Sistem Informasi • Depok</div>
+        <div class="subtitle">IPK:3.12     </div>
+        <div class="date">2000 – 2005</div>
+      </div>
+      <div class="item">
+        <div class="title">SLTA Negeri 89 • Jakarta</div>
+        <div class="date">1997 – 2000</div>
+      </div>
+      <div class="item">
+        <div class="title">SLTP Negeri 193 • Jakarta</div>
+        <div class="date">1994 – 1997</div>
+      </div>
+      <div class="item">
+        <div class="title">SD Negeri 04 • Jakarta</div>
+        <div class="date">1988 – 1994</div>
+      </div>
+    </section>
+
+    <!-- Pengalaman Kerja -->
+    <section>
+      <h2><i class="fas fa-briefcase"></i> Pengalaman Kerja</h2>
+      <div class="item">
+        <div class="title">Senior Staff Procurement • PT. Arthaasia Finance  </div>
+         <div class="date">Nov 2020 – Sekarang</div>
+      </div>
+      <div class="item">
+        <div class="title">GA Senior Staff • PT. Hitachi Capital Finance Indonesia</div>
+        <div class="date">Nov 2018 – Nov 2020</div>
+      </div>
+      <div class="item">
+        <div class="title">GA Staff • PT. ITC Auto Multifinance</div>
+        <div class="date">Mei 2014 – Okt 2018</div>
+      </div>
+      <div class="item">
+        <div class="title">GA Officer • PT.SMART Tbk</div>
+        <div class="date">Maret 2013 – April 2014</div>
+      </div>
+      <div class="item">
+        <div class="title">HRDGA Admin Payroll • PT. Sunstar Engineering Indonesia</div>
+        <div class="date">Nov 2011 – Jan 2013</div>
+      </div>
+      <div class="item">
+        <div class="title">GA Fixed Asset • PT.WOM Finance</div>
+        <div class="date">Jan 2011 – Okt 2011</div>
+      </div>
+      <div class="item">
+        <div class="title">GA Branch • PT. Toyota Astra Financial Services</div>
+        <div class="date">Sep 2009 – Sep 2010</div>
+      </div>
+      <div class="item">
+        <div class="title">Staff Admin Data Entry • PT. Tempo Logistics</div>
+        <div class="date">Mei 2008 – Mei 2009</div>
+      </div>
+      <div class="item">
+        <div class="title">Operator Komputer / Wording • PT.Sandipala Arthaputra</div>
+        <div class="date">Jan 2007 – Jul 2007</div>
+      </div>
+    </section>
+
+    <!-- Kemampuan -->
+    <section>
+      <h2><i class="fas fa-tools"></i> Kemampuan</h2>
+      <div class="skills">
+        <span>Ms.Office</span>
+        <span>Bahasa Inggris Pasif</span>
+        <span>SIM A & SIM C</span>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+   
+  </div>
+
+</body>
+</html>
